@@ -793,9 +793,6 @@ body.dark .calendar-day {
 
 }
 
-/* ---------- Theme Toggle ---------- */
-
-
 #theme-btn {
 
 
@@ -903,7 +900,7 @@ body.dark .favorite-item {
 
 
 
-/* normal mode */
+
 
 .history-item,
 .favorite-item {
@@ -1014,8 +1011,6 @@ body.dark header {
 
 }
 
-/* ---------- Clear Buttons ---------- */
-
 
 #clear-history-btn,
 #clear-favorites-btn {
@@ -1070,7 +1065,6 @@ body.dark header {
 
 }
 
-/* Real Calendar */
 
 
 #calendar-container {

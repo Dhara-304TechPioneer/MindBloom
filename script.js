@@ -184,9 +184,6 @@ moodButtons.forEach(button => {
 
 });
 
-// FIX: typing a new feeling should release any previously clicked mood button,
-// so Generate Thought goes back to auto-detecting the mood from the text
-// instead of reusing whatever mood button was clicked earlier.
 feelingInput.addEventListener("input", () => {
 
     selectedMood = "";
@@ -268,8 +265,6 @@ if(selectedMood === ""){
 
     }
 
-    // FIX: sync currentThought immediately so "Save Favorite" always grabs the
-    // real thought, even if clicked during the loading animation below.
     currentThought = finalThought;
 
 thoughtText.innerHTML =
@@ -617,11 +612,6 @@ themeBtn.addEventListener("click",()=>{
 });
 
 }
-
-
-
-// keep theme after refresh
-
 
 if(localStorage.getItem("theme") === "dark"){
 
